@@ -1,0 +1,39 @@
+# Holo Surf Capbreton
+
+> École de surf itinérante à Capbreton, dans les Landes. Paul, moniteur diplômé du BPJEPS Surf et sports associés, encadre lui-même chaque cours : cours collectifs (8 surfeurs maximum), cours particuliers (jusqu'à 4 personnes) et coaching vidéo, dès 5 ans, matériel et assurance compris. Les cours ont lieu le plus souvent à la plage du Santocha, et selon la houle à Hossegor ou Seignosse. École labellisée Ecosafe Surfing. Cours en français, anglais et espagnol.
+
+Il n'y a pas de réservation en ligne : on écrit à Paul avec ses dates, le nombre de surfeurs et leur niveau, il répond par e-mail.
+
+## Pages principales
+
+- [Cours et tarifs](https://agencekoino.github.io/holo-surf-capbreton/cours-de-surf-capbreton): cours collectifs, particuliers et coaching vidéo de 1h30, tarifs de l'année
+- [Location](https://agencekoino.github.io/holo-surf-capbreton/location-surf-capbreton): planches en mousse, hybrides et combinaisons, à l'heure ou à la journée
+- [Webcam et infos surf](https://agencekoino.github.io/holo-surf-capbreton/webcam-capbreton): webcam du Santocha, prévisions, baïnes et vagues
+- [Les spots](https://agencekoino.github.io/holo-surf-capbreton/spots-surf-capbreton): plages de Capbreton, Hossegor et Seignosse selon le niveau
+- [Le moniteur](https://agencekoino.github.io/holo-surf-capbreton/moniteur-surf-capbreton): Paul, sa façon d'enseigner et le label Ecosafe Surfing
+- [Réserver un cours](https://agencekoino.github.io/holo-surf-capbreton/reserver-cours-surf-capbreton): formulaire de demande
+- [Blog](https://agencekoino.github.io/holo-surf-capbreton/blog): marées, spots, sécurité et conseils
+
+## Contact
+
+- Téléphone et WhatsApp : 06 60 95 77 20
+- E-mail : holosurfcapbreton@gmail.com
+- Adresse : 29b rue Jean-Baptiste Gabarra, 40130 Capbreton
+
+## Articles du blog
+
+- [Plages de Seignosse : Estagnots, Bourdaines, Penon et Casernes](https://agencekoino.github.io/holo-surf-capbreton/blog/plage-seignosse): Plage Seignosse : les Estagnots, les Bourdaines, le Penon et les Casernes. Vagues, niveau, surveillance 2026, parking et accès, plage par plage, par Paul.
+- [Plages de Capbreton : le guide plage par plage](https://agencekoino.github.io/holo-surf-capbreton/blog/plage-capbreton): Plage Capbreton : Notre-Dame, l'Estacade, la Centrale, le Prévent, le Santocha, la Piste et les Océanides. Surveillance 2026, vagues, niveau et parking, par Paul.
+- [Plage des Bourdaines à Seignosse : surf, baignade et accès](https://agencekoino.github.io/holo-surf-capbreton/blog/plage-des-bourdaines): Plage des Bourdaines à Seignosse : une plage plus tranquille entre les Estagnots et le Penon. Vagues, niveau, baignade surveillée en 2026, parking et vélo.
+- [Plage des Estagnots : vagues, marée, accès et niveau](https://agencekoino.github.io/holo-surf-capbreton/blog/plage-des-estagnots): Plage des Estagnots à Seignosse : des vagues souvent plus grosses qu'ailleurs, la meilleure marée, les courants, le parking gratuit et la surveillance 2026. Par Paul.
+- [Le Gouf de Capbreton : le canyon qui façonne les vagues des Landes](https://agencekoino.github.io/holo-surf-capbreton/blog/gouf-de-capbreton): Le Gouf de Capbreton vu par un surfeur : profondeur, longueur, formation, effet sur La Nord et les plages de Capbreton, faune et requins. Avec les sources scientifiques.
+- [Labenne Océan : la plage, les vagues et les précautions](https://agencekoino.github.io/holo-surf-capbreton/blog/labenne-ocean): Labenne Océan, au sud de Capbreton : la plage centrale, la surveillance 2026, les vagues, les baïnes et le shore break, l'accès et le parking. Les conseils de Paul.
+- [Retraite surf à Hossegor : comment je coache une semaine de progression](https://agencekoino.github.io/holo-surf-capbreton/blog/surf-camp-hossegor): Surf camp à Hossegor : comment Paul coache une semaine de retraite surf pour surfeurs intermédiaires, entre sessions filmées, analyse vidéo et spots choisis selon la houle.
+- [Baïnes dans les Landes : comment les repérer et comment en sortir](https://agencekoino.github.io/holo-surf-capbreton/blog/baines-landes): Baïnes dans les Landes : ce qu'est une baïne, quand le courant se forme, comment la repérer depuis la plage et comment en sortir, à la nage ou sur une planche.
+- [Windguru Capbreton : lire le tableau et savoir s'il y a des vagues](https://agencekoino.github.io/holo-surf-capbreton/blog/windguru-capbreton): Windguru Capbreton expliqué par un moniteur : vent, rafales, vagues, période, modèles et fiabilité. Comment lire le tableau et savoir s'il y aura des vagues.
+- [Plages d'Hossegor : le guide plage par plage, de La Sud à La Nord](https://agencekoino.github.io/holo-surf-capbreton/blog/plage-hossegor): Plage Hossegor : La Sud, La Centrale et La Nord, La Gravière, la plage naturiste et les plages du lac. Surveillance 2026, dangers et règles du surf, par Paul.
+- [Marée à Capbreton : horaires, coefficients et meilleur moment pour surfer](https://agencekoino.github.io/holo-surf-capbreton/blog/maree-capbreton): Marée à Capbreton : horaires et coefficients du jour, et à quelle marée surfer sur chaque plage. Les repères de Paul, moniteur de surf à Capbreton.
+
+## Pour aller plus loin
+
+- [Texte complet des pages principales](https://agencekoino.github.io/holo-surf-capbreton/llms-full.txt)
